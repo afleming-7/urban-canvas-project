@@ -1,8 +1,20 @@
+import Hero from "@/components/home/Hero";
+import Section from "@/components/ui/Section";
+import SectionHeading from "@/components/ui/SectionHeading";
+import StoryCard from "@/components/cards/StoryCard";
+
+import { stories } from "@/data/stories";
+
 export default function HomePage() {
   return (
-    <main>
-      <h1>Urban Canvas Project</h1>
-      <p>Documenting street art through photography and storytelling.</p>
-    </main>
+    <>
+      <Hero />
+
+      <Section>
+        <SectionHeading>Featured Story</SectionHeading>
+
+        <StoryCard {...stories[0]} />
+      </Section>
+    </>
   );
 }
