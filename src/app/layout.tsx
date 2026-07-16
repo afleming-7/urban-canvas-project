@@ -27,13 +27,19 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.variable} ${manrope.variable}`}>
-        <Header />
+        <div className="flex min-h-screen flex-col">
+          <body className={`${inter.variable} ${manrope.variable}`}>
+            <div className="flex min-h-screen flex-col">
+              <Header />
 
-        <main>
-          <Container>{children}</Container>
-        </main>
+              <main className="flex-1">
+                <Container>{children}</Container>
+              </main>
 
-        <Footer />
+              <Footer />
+            </div>
+          </body>
+        </div>
       </body>
     </html>
   );
